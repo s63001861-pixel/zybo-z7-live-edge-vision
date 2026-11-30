@@ -1,0 +1,28 @@
+{
+ "enh_edge_pipeline_otsu": {
+  "lut": 3385.0,
+  "ff": 3519.0,
+  "ramb36": 0.0,
+  "ramb18": 8.0,
+  "bram_tiles": 4.0,
+  "dsp": 10.0,
+  "period": 10.0,
+  "wns": -9.273,
+  "whs": 0.097,
+  "path_ns": 19.273,
+  "fmax_mhz": 51.9
+ },
+ "enh_otsu_stream_alone": {
+  "lut": 1230.0,
+  "ff": 439.0,
+  "ramb36": 0.0,
+  "ramb18": 2.0,
+  "bram_tiles": 1.0,
+  "dsp": 10.0,
+  "period": 10.0,
+  "wns": -9.54,
+  "whs": 0.168,
+  "path_ns": 19.54,
+  "fmax_mhz": 51.2
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "31x23 mode0": "PASS core W=31 H=23 frames=42 mode=0 g=25578 s=21546 n=17850 out=17850 first_latency=203",
+ "31x23 mode1": "PASS core W=31 H=23 frames=42 mode=1 g=25578 s=21546 n=17850 out=17850 first_latency=273",
+ "31x23 mode2": "PASS core W=31 H=23 frames=42 mode=2 g=25578 s=21546 n=17850 out=17850 first_latency=1163",
+ "cover_hits": {
+  "c_diag": 28746,
+  "c_weak": 2928,
+  "c_strong": 13071,
+  "c_frame": 126
+ },
+ "coverage_by_file": {
+  "classify_hist.sv": {
+   "points": 65,
+   "covered": 57,
+   "pct": 87.7
+  },
+  "dir_decide.sv": {
+   "points": 2,
+   "covered": 2,
+   "pct": 100.0
+  },
+  "dirnms.sv": {
+   "points": 22,
+   "covered": 22,
+   "pct": 100.0
+  },
+  "gauss.sv": {
+   "points": 21,
+   "covered": 21,
+   "pct": 100.0
+  },
+  "linebuf.sv": {
+   "points": 63,
+   "covered": 63,
+   "pct": 100.0
+  },
+  "sobel.sv": {
+   "points": 52,
+   "covered": 52,
+   "pct": 100.0
+  },
+  "top.sv": {
+   "points": 72,
+   "covered": 69,
+   "pct": 95.8
+  }
+ },
+ "coverage_total_pct": 96.3,
+ "mutant_cls11": [
+  "[2235000] %Error: core_sva.sv:26: Assertion failed in TOP.tb_core_regression.dut.u_classify_hist.u_sva.a_cls_legal: 'assert' failed.",
+  "%Error: tb/sva/core_sva.sv:26: Verilog $stop"
+ ]
+}

@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+out/
+*.vcd
+*.vvp
+*.jou
+*.log
+*.str
+clockInfo.txt
+xelab.pb
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+fpga/reports/*.bit
+fpga/reports/*.ltx
+
+tb/vectors/generated/
+results/
+randomtests/
+
+# Vivado/xsim scratch and local-only data
+.Xil/
+xelab.*
+xsim.dir/
+*.pb
+vivado*.backup.*
+demo_photos/
+
+# Not ours to publish: copyrighted artwork and course material (kept locally)
+Demon-Slayer-Anime-3.jpg
+P7_Master_Project_Plan.pdf
